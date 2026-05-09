@@ -1,0 +1,17 @@
+{
+  "nodes": {
+    "NodeA": {
+      "ports": {
+        "1": "free",
+        "2": "free"
+      }
+    },
+    "NodeB": {
+      "ports": {
+        "1": "free",
+        "2": "free"
+      }
+    }
+  },
+  "services": []
+}

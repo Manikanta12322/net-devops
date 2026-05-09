@@ -1,0 +1,23 @@
+{
+    "nodes": {
+        "NodeA": {
+            "ports": {
+                "1": "used",
+                "2": "free"
+            }
+        },
+        "NodeB": {
+            "ports": {
+                "1": "used",
+                "2": "free"
+            }
+        }
+    },
+    "services": [
+        {
+            "source": "NodeA",
+            "destination": "NodeB",
+            "bandwidth": "100G"
+        }
+    ]
+}
